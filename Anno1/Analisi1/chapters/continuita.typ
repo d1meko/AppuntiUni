@@ -25,3 +25,30 @@ Scriveremo
 
 $limits(lim)_(x arrow.r x_0) f(x) = l$
 ]
+
+#exa[][
+$f: [-1, +infinity) arrow.r RR$
+
+$f(x) = sqrt(1 + x)$
+
+Mostriamo che:
+
+$limits(lim)_(x arrow.r 3) f(x) = 2$
+
+Fissiamo $epsilon > 0$. Cerchiamo $delta$ tale che:
+
+$|sqrt(1+x)-2|<epsilon thin forall x in B_delta (3) thin x != 3$
+
+Equivale a dire:
+
+$
+2 - epsilon < sqrt(1+x) < 2+epsilon\
+(2-epsilon)^2-1 < x < (2+epsilon)^2-1\
+3-4epsilon + epsilon^2 < x < 3+4epsilon+epsilon^2
+$
+
+Quindi basta schegliere $delta$ tale che:
+
+$B_delta (x) subset (3-4epsilon + epsilon^2 < x < 3+4epsilon+epsilon^2)$
+
+]
